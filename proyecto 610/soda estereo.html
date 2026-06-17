@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>★~ [Soda Stereo] ~★ ¡¡Bienvenidos!!</title>
+    <style>
+        /* FONDO TÍPICO DE LOS 2000 */
+        body {
+            background-color: #07050f;
+            background-image: 
+                radial-gradient(#00ffff, rgba(0,255,255,.2) 2px, transparent 40px),
+                radial-gradient(#bd00ff, rgba(189,0,255,.15) 1px, transparent 30px),
+                radial-gradient(#ffffff, rgba(255,255,255,.1) 2px, transparent 40px);
+            background-size: 550px 550px, 350px 350px, 250px 250px;
+            background-position: 0 0, 40px 60px, 130px 270px;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            cursor: crosshair; 
+        }
+
+        /* CONTENEDOR PRINCIPAL ESTILO MYSPACE */
+        .blog-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: rgba(13, 10, 25, 0.92);
+            border: 3px dashed #00ffff;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 3px double #bd00ff;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-family: 'Impact', sans-serif;
+            color: #00ffff;
+            text-shadow: 3px 3px #bd00ff, 5px 5px #0055ff;
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .subtitulo {
+            color: #bd00ff;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        /* SECCIÓN DE PERFIL (BANDA) */
+        .artist-profile {
+            display: flex;
+            gap: 20px;
+            background: #141126;
+            border: 2px solid #bd00ff;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            align-items: center;
+        }
+
+        .artist-img {
+            width: 180px;
+            height: 180px;
+            border: 3px double #bd00ff;
+            background-color: #000;
+            overflow: hidden; /* Para que la imagen no se salga del cuadro */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #00ffff;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 4px 4px 0px #00ffff;
+        }
+
+        .artist-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ajusta la foto sin deformarla */
+        }
+
+        .bio {
+            flex: 1;
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+
+        .bio b {
+            color: #00ffff;
+        }
+
+        .blog-section {
+            background: #141126;
+            border: 2px solid #bd00ff;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #00ffff;
+            background: #080614;
+            padding: 5px 10px;
+            display: inline-block;
+            font-size: 1.5rem;
+            border-radius: 5px;
+            margin-top: 0;
+            border: 1px inset #00ffff;
+        }
+
+        /* LISTA DE ÁLBUMES CON PORTADAS */
+        .album-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .album-item {
+            background: #0a0817;
+            border-left: 8px solid #00ffff;
+            padding: 15px;
+            box-shadow: 3px 3px 0px #bd00ff;
+            display: flex; /* Flexbox para poner la portada al lado del texto */
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .album-item.favorito {
+            border-left: 8px solid #ffff00;
+            box-shadow: 3px 3px 0px #00ffff;
+            background: #1f0b29;
+        }
+
+        .album-cover {
+            width: 100px;
+            height: 100px;
+            border: 1px solid #bd00ff;
+            background-color: #000;
+            flex-shrink: 0;
+        }
+
+        .album-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .album-info {
+            flex: 1;
+        }
+
+        .album-item h3 {
+            margin: 0 0 5px 0;
+            color: #ffff00;
+            font-size: 1.3rem;
+        }
+
+        .album-item.favorito h3 {
+            color: #00ffff;
+        }
+
+        .year {
+            color: #bd00ff;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .songs {
+            color: #00ffff;
+            font-size: 0.95rem;
+            margin-top: 8px;
+            display: block;
+        }
+
+        .counter {
+            text-align: center;
+            margin-top: 30px;
+            font-family: monospace;
+            font-size: 1.2rem;
+            background: #000;
+            padding: 10px;
+            display: inline-block;
+            border: 1px solid #bd00ff;
+            color: #00ff00;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #5d5680;
+        }
+
+        .blink {
+            animation: blinker 1.5s linear infinite;
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="blog-container">
+
+        <!-- Encabezado -->
+        <header>
+            <h1>★ ~ Soda Stereo ~ ★</h1>
+            <div class="subtitulo">¡¡¡La banda mÁs mejor del wordjanlkdnafl!!! </div>
+        </header>
+
+        <!-- Biografía + FOTO DE LA BANDA -->
+        <section class="artist-profile">
+            <!-- UBICACIÓN 1: PON TU IMAGEN DE SODA AQUÍ ABAJO -->
+            <div class="artist-img">
+                <img src="4.jfif" alt="Soda Stereo">
+            </div>
+            <div class="bio">
+                <h2>¿¿Quienes son?? ¡Lee esto!</h2>
+                <p>Holaaa!! Bienvenidos a mi rincón cibernético jeje :3 Hoy les quiero platicar de la banda que revolucionó TODO: ¡<b>Soda Stereo</b>! Son un trío legendario de Argentina (formado por Gustavo Cerati, Zeta Bosio y Charly Alberti). Tienen rolas perfectas para cantar a todo pulmón en tu cuarto!</p>
+            </div>
+        </section>
+
+        <!-- Discografía + PORTADAS -->
+        <div class="blog-section">
+            <h2>★ Mi Discografía Favorita (¡Los discos más brutales!) ★</h2>
+            
+            <div class="album-list">
+
+                <!-- Confort y música para volar -->
+               
+                    <div class="album-info">
+                        <h3>¡¡Confort y Música para Volar!! <span class="blink">¡EL MEJOR UNPLUGGED!</span></h3>
+                        <span class="year">Año de lanzamiento: 1996</span>
+                        <p>¡Este disco en vivo para MTV es una verdadera obra de arte interestelar!</p>
+                        <span class="songs"><b>Mis canciones favs:</b> "En la Ciudad de la Furia", "Un Misil en mi Placard".</span>
+                    </div>
+                </div>
+
+                <!-- Signos -->
+                <div class="album-item">
+                  
+                    </div>
+                    <div class="album-info">
+                        <h3>Signos</h3>
+                        <span class="year">Año de lanzamiento: 1986</span>
+                        <p>El disco más oscuro, gótico y poético que tienen.</p>
+                        <span class="songs"><b>Mis canciones favs:</b> "Persiana Americana", "Prófugos".</span>
+                    </div>
+                </div>
+
+                <!-- Canción Animal -->
+                <div class="album-item">
+                  
+                    <div class="album-info">
+                        <h3>Canción Animal</h3>
+                        <span class="year">Año de lanzamiento: 1990</span>
+                        <p>¡¡Súper discazo total!! Con este conquistaron toda Latinoamérica por completo.</p>
+                        <span class="songs"><b>Mis canciones favs:</b> "De Música Ligera", "Un Millón de Años Luz".</span>
+                    </div>
+                </div>
+
+                <!-- Dynamo -->
+               
+                    <div class="album-info">
+                        <h3>Dynamo</h3>
+                        <span class="year">Año de lanzamiento: 1992</span>
+                        <p>Su disco más experimental y ruidoso (estilo Shoegaze).</p>
+                        <span class="songs"><b>Mis canciones favs:</b> "Primavera 0", "Luna Roja".</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <center>
+            <div class="counter">
+                "¡tankiusnyas!
+            </div>
+        </center>
+
+        <footer>
+
+    
+
+    </div>
+
+</body>
+</html>

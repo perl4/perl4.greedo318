@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>★~ [Enjambre] ~★ ¡¡Bienvenidos!!</title>
+    <style>
+        /* FONTO TÍPICO DE LOS 2000: Patrón de estrellas retro con CSS */
+        body {
+            background-color: #111;
+            background-image: 
+                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
+                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
+                radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px);
+            background-size: 550px 550px, 350px 350px, 250px 250px;
+            background-position: 0 0, 40px 60px, 130px 270px;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            /* Cursor personalizado clásico de los blogs viejos */
+            cursor: crosshair; 
+        }
+
+        /* CONTENEDOR PRINCIPAL ESTILO MYSPACE */
+        .blog-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: rgba(20, 20, 20, 0.9);
+            border: 3px dashed #ff007f; /* Borde punteado fucsia */
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        /* MARQUESINA / ENCABEZADO */
+        header {
+            text-align: center;
+            border-bottom: 3px double #00ffff;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-family: 'Impact', sans-serif;
+            color: #ff007f;
+            text-shadow: 3px 3px #00ffff, 5px 5px #ff007f;
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .subtitulo {
+            color: #00ffff;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        /* CAJAS DE TEXTO / SECCIONES */
+        .blog-section {
+            background: #222;
+            border: 2px solid #00ffff;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #ff007f;
+            background: #111;
+            padding: 5px 10px;
+            display: inline-block;
+            font-size: 1.5rem;
+            border-radius: 5px;
+            margin-top: 0;
+            border: 1px inset #ff007f;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        /* MENSAJE DE ESTADO EMOCIONAL (Muy de la época) */
+        .mood-bar {
+            background: #333;
+            border: 1px dotted #fff;
+            padding: 8px;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            color: #ffff00;
+        }
+
+
+        /* LISTA DE ÁLBUMES */
+        .album-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .album-item {
+            background: #151515;
+            border-left: 8px solid #ff007f;
+            padding: 15px;
+            box-shadow: 3px 3px 0px #00ffff;
+        }
+
+        /* Resaltado especial para el primer álbum */
+        .album-item.consuelo {
+            border-left: 8px solid #ffff00;
+            box-shadow: 3px 3px 0px #ff007f;
+            background: #251525;
+        }
+
+        .album-item h3 {
+            margin: 0 0 5px 0;
+            color: #ffff00;
+            font-size: 1.3rem;
+        }
+
+        .album-item.consuelo h3 {
+            color: #00ffff;
+        }
+
+        .year {
+            color: #ff007f;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .songs {
+            color: #00ffff;
+            font-size: 0.95rem;
+            margin-top: 8px;
+            display: block;
+        }
+
+        /* LOGO DE VISITAS TÍPICO DE LOS 2000 */
+        .counter {
+            text-align: center;
+            margin-top: 30px;
+            font-family: monospace;
+            font-size: 1.2rem;
+            background: #000;
+            padding: 10px;
+            display: inline-block;
+            border: 1px solid #00ffff;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        /* EFECTO DE TEXTO QUE PARPADEA (Estilo etiqueta <blink> antigua) */
+        .blink {
+            animation: blinker 1.5s linear infinite;
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="blog-container">
+
+        <!-- Encabezado -->
+        <header>
+            <h1>★ ~ Enjambre:D ~ ★</h1>
+            <div class="subtitulo">¡¡Una de lass meejores bandas mexicanas!! (según yo jejej:3)</div>
+        </header>
+
+      
+
+        <!-- Biografía -->
+        <div class="blog-section">
+            <h2>¿¿Quienes son?? ¡Lee esto!</h2>
+            <p>Holaaa!! Bienvenidos a mi página jeje. Hoy les vengo a hablar de <b>Enjambre</b>. Son una súper banda de rock alternativo originaria de Fresnillo, Zacatecas. Tienen un estilo único que suena súper retro, como si mezclaras rock moderno con las baladas románticas y tristes que escuchaban tus papás en los 70s. ¡Tienen demasiada onda y letras para llorar en tu cuarto!</p>
+        </div>
+
+        <!-- Discografía -->
+        <div class="blog-section">
+            <h2>★ Mi Discografía Favorita (¡Los mejores discos!) ★</h2>
+           
+        <div class="album-list">
+
+                <!-- mi álbum favorito!!!1: CONSUELO EN DOMINGO -->
+                <div class="album-item consuelo">
+                    <h3>¡¡Consuelo en Domingo!! <span class="blink">¡EL PRIMERO!</span></h3>
+                    <span class="year">Año de lanzamiento: 2005</span>
+                    <p>¡Este es su primerísimo disco de estudio! Lo grabaron cuando estaban en California. Es un álbum súper raro, indie y difícil de conseguir en físico, pero tiene un sonido súper crudo y experimental que te atrapa por completo. Es hermoso de principio a fin.</p>
+                    <span class="songs"><b>Mis canciones favs:</b> "Biografía", "Momento", "El beso del payaso".</span>
+                </div>
+
+                <!-- El Segundo es Felino -->
+                <div class="album-item">
+                    <h3>El Segundo es Felino</h3>
+                    <span class="year">Año de lanzamiento: 2008</span>
+                    <p>El disco que los hizo súper famosos en todos lados. Aquí se define totalmente ese sonido de órganos antiguos e historias de amor trágicas. ¡Un clásico de los festivales!</p>
+                    <span class="songs"><b>Mis canciones favs:</b> "Manía Cardíaca", "Impacto" (¡con Lo Blondo de Hello Seahorse!).</span>
+                </div>
+
+                <!-- Daltónico -->
+                <div class="album-item">
+                    <h3>Daltónico</h3>
+                    <span class="year">Año de lanzamiento: 2010</span>
+                    <p>¡¡Súper discazo!! Con este álbum se volvieron gigantes en México. Es súper enérgico pero sin perder ese toque pop triste que nos encanta a todos.</p>
+                    <span class="songs"><b>Mis canciones favs:</b> "Dulce Soledad", "Visita", "Enemigo".</span>
+                </div>
+
+                <!-- Huéspedes del Orbe -->
+                <div class="album-item">
+                    <h3>Huéspedes del Orbe</h3>
+                    <span class="year">Año de lanzamiento: 2012</span>
+                    <p>Un disco conceptual que parece sacado de una película de ciencia ficción vieja o de un cómic retro. Los sintetizadores espaciales aquí suenan increíbles.</p>
+                    <span class="songs"><b>Mis canciones favs:</b> "Somos Ajenos", "Elemento".</span>
+                </div>
+
+            </div>
+        </div>
+
+        <center>
+            <div class="counter">
+                "Bendito sea tu consuelo en domingo"
+            </div>
+        </center>
+
+        <!-- Firmas / Footer -->
+        <footer>
+            <p>Diseño web por un fan - 2006-2026 © - Hecho con bloques de notas y una friki aca toda tomta</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>★ Zoé - 2000s Player Fanpage ★</title>
+    <style>
+        /* --- ESTILOS GLOBALES DOSMILEROS --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        body {
+            background-color: #0b0914;
+            background-image: radial-gradient(#1e1233 1px, transparent 1px);
+            background-size: 20px 20px;
+            color: #e0d5f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* --- CONTENEDOR PRINCIPAL --- */
+        .main-container {
+            width: 100%;
+            max-width: 800px;
+            border: 2px dashed #9d4edd;
+            background-color: #130f26;
+            padding: 20px;
+            box-shadow: 0px 0px 15px #7b2cbf;
+        }
+
+        /* --- ENCABEZADO --- */
+        header {
+            text-align: center;
+            border-bottom: 2px dashed #9d4edd;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: #ff60af;
+            text-shadow: 2px 2px 0px #7b2cbf, 0px 0px 8px #ff60af;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            color: #00f0ff;
+            margin-top: 5px;
+        }
+
+        /* --- REPRODUCTOR DOSMILERO --- */
+        .player-container {
+            background: linear-gradient(145deg, #1a153a, #241c4f);
+            border: 3px double #00f0ff;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 25px;
+            box-shadow: inset 0px 0px 10px #000;
+        }
+
+        .player-display {
+            background-color: #050310;
+            border: 1px solid #9d4edd;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            margin-bottom: 15px;
+            height: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .track-title {
+            color: #00f0ff;
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-shadow: 0 0 5px rgba(0, 240, 255, 0.5);
+            animation: blink 1.5s infinite;
+        }
+
+        .track-status {
+            color: #ff60af;
+            font-size: 0.8rem;
+            margin-top: 4px;
+        }
+
+        .player-controls {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .btn-control {
+            background-color: #130f26;
+            border: 2px solid #9d4edd;
+            color: #e0d5f5;
+            padding: 8px 15px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: all 0.2s;
+        }
+
+        .btn-control:hover {
+            background-color: #9d4edd;
+            color: #050310;
+            box-shadow: 0px 0px 8px #9d4edd;
+        }
+
+        /* --- SECCIÓN DE CONTENIDO --- */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media (min-width: 600px) {
+            .content-grid {
+                grid-template-columns: 1fr 2fr;
+            }
+        }
+
+        /* --- GALERÍA / FOTO --- */
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .photo-frame {
+            border: 4px solid #ff60af;
+            background-color: #000;
+            padding: 5px;
+            box-shadow: 5px 5px 0px #7b2cbf;
+            width: 200px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .photo-placeholder {
+            color: #7b2cbf;
+            font-size: 0.8rem;
+            text-align: center;
+        }
+
+        /* --- BIOGRAFÍA Y DATOS --- */
+        .bio-section {
+            border: 1px solid #7b2cbf;
+            background-color: rgba(30, 18, 51, 0.4);
+            padding: 15px;
+        }
+
+        .bio-section h2 {
+            color: #00f0ff;
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed #00f0ff;
+            padding-bottom: 5px;
+        }
+
+        .bio-text {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .tracklist {
+            list-style: none;
+        }
+
+        .tracklist li {
+            padding: 5px 0;
+            border-bottom: 1px dotted #3a225d;
+            font-size: 0.9rem;
+        }
+
+        .tracklist li::before {
+            content: "★ ";
+            color: #ff60af;
+        }
+
+        /* --- ANIMACIONES Y PIE --- */
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 0.75rem;
+            color: #7b2cbf;
+            border-top: 2px dashed #9d4edd;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- ENCABEZADO -->
+        <header>
+            <h1>.: Zoé :.</h1>
+            <div class="subtitle">Space Neon Room // Personal Fanpage</div>
+        </header>
+
+      
+        </div>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="content-grid">
+            <!-- COLUMNA IZQUIERDA: IMAGEN -->
+            <div class="sidebar">
+                <div class="photo-frame">
+                    <!-- Reemplaza src con la URL de la imagen de Zoé cuando la tengas -->
+                    <img src="Zoe!.jfif" alt="Zoé Space" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <div class="photo-placeholder" style="display: none;">[ insert_pic_here.jpg ]</div>
+                </div>
+            </div>
+
+            <!-- COLUMNA DERECHA: INFO -->
+            <div class="bio-section">
+                <h2>★ contexto ojitosvoids ★</h2>
+                <p class="bio-text">
+                   Zoé es una banda mexicana de rock alternativo formada en Cuernavaca, Morelos. La agrupación se formó en 1994 aunque tuvo una alineación establecida hasta 1997. Desde esa fecha ha contribuido a la música en español a gran escala durante los veintinueve años que tiene en el mercado musical
+                </p>
+
+                <h2>★ Playlist Recomendada ★</h2>
+                <ul class="tracklist">
+                    <li>Vía Láctea</li>
+                    <li>Soñé</li>
+                    <li>No Me Destruyas</li>
+                    <li>Luna</li>
+                    <li>Poli</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- PIE DE PÁGINA -->
+        <footer>
+           
+        </footer>
+    </div>
+
+</body>
+</html>
